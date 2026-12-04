@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { Linkedin, Users, Instagram, Facebook } from "lucide-react";
-import { SiMeetup } from "react-icons/si";
 import { EmailSignup, type EmailSignupDict } from "@/components/email-signup";
 import { HankoCta } from "@/components/hanko-cta";
 import type { Locale } from "@/lib/i18n";
@@ -9,7 +8,6 @@ const socialLinks = {
   line: "https://lin.ee/nB41KHn",
   instagram: "https://www.instagram.com/_netwalking",
   facebook: "https://www.facebook.com/NetWalking.official/",
-  meetup: "https://www.meetup.com/netwalking/",
   linkedin: "https://www.linkedin.com/company/netwalking",
   x: "https://x.com/_NetWalking",
   skool: "https://www.skool.com/glokyo-4028",
@@ -129,10 +127,6 @@ export function Footer({ locale, dict }: { locale: Locale; dict: FooterDict }) {
               <Link href={socialLinks.facebook} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 !text-white/70 transition hover:!text-white">
                 <Facebook className="h-4 w-4 text-green" />
                 <span>Facebook</span>
-              </Link>
-              <Link href={socialLinks.meetup} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 !text-white/70 transition hover:!text-white">
-                <SiMeetup className="h-4 w-4 text-green" />
-                <span>Meetup</span>
               </Link>
               <Link href={socialLinks.linkedin} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 !text-white/70 transition hover:!text-white">
                 <Linkedin className="h-4 w-4 text-green" />

@@ -1,0 +1,21 @@
+---
+no: "030"
+series: "NetWalking"
+title: "3rd Anniversary Walk"
+date: "2026-12-21"
+time: "12:00-14:00"
+course: "Imperial Palace 皇居"
+meetingPoint: "Remains of Wadakuramon Gate Guardhouse"
+meetingPointJp: "元宮城和田倉門守衛所"
+mapLink: "https://maps.app.goo.gl/E9Rf6AyM5Z8CQFnt8"
+meetupLink: ""
+linkedinLink: ""
+peatixLink: ""
+linkedinReportLink: ""
+stravaLink: ""
+komootLink: ""
+attendees: 0
+coverImage: "/events/netwalking-030.webp"
+teaser: "Three years of NetWalking, back where it started: a 5K loop around the Palace."
+teaserJp: "NetWalking 3周年。始まりの場所、皇居を一周5km歩きます。"
+---
